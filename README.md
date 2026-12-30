@@ -1,0 +1,1 @@
+Directory glob of WiFi roam latency ping logs is aggregated into diff stats, deduplicating adjacent samples before drawing a minimal ASCII chart.
